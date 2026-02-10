@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Jewelry | Timeless Elegance</title>
+    <style>
+        /* --- CSS Styles --- */
+        :root {
+            --primary: #333;
+            --accent: #b08d57; /* Gold */
+            --light: #f9f9f9;
+            --white: #ffffff;
+            --text: #555;
+            --font-main: 'Helvetica Neue', Arial, sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-main);
+            color: var(--text);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+
+        a { text-decoration: none; color: inherit; transition: 0.3s; }
+        ul { list-style: none; }
+
+        /* --- Header/Nav (Flexbox) --- */
+        header {
+            background-color: var(--white);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #eee;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+            letter-spacing: 2px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com') no-repeat center center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding: 0 1rem;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            letter-spacing: 3px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+        }
+
+        .btn {
+            padding: 10px 25px;
+            background-color: var(--accent);
+            color: var(--white);
+            border-radius: 2px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+        }
+
+        .btn:hover {
+            background-color: #96784a;
+        }
+
+        /* --- Section General --- */
+        section {
+            padding: 4rem 5%;
+        }
+
+        h2.section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 3rem;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* --- Featured Grid (CSS Grid) --- */
+        .featured-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: var(--white);
+            border: 1px solid #eee;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .product-card h3 {
+            margin: 1rem 0 0.5rem;
+            font-weight: 500;
+        }
+
+        .product-card p {
+            color: var(--accent);
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        /* --- Features Section --- */
+        .features {
+            background-color: var(--light);
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 2rem;
+            text-align: center;
+        }
+
+        .feature-item {
+            flex: 1 1 250px;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: var(--primary);
+            color: #ddd;
+            padding: 3rem 5%;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        /* --- Responsiveness --- */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            nav ul { display: none; } /* Simple hide for mobile, normally a hamburger menu */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Header -->
+    <header>
+        <div class="logo">AURA</div>
+        <nav>
+            <ul>
+                <li><a href="#">Collections</a></li>
+                <li><a href="#">New Arrivals</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section class="hero">
+        <h1>Timeless Brilliance</h1>
+        <p>Discover handcrafted jewelry designed to last a lifetime.</p>
+        <a href="#" class="btn">Explore Collection</a>
+    </section>
+
+    <!-- 3. Featured Collections (Grid) -->
+    <section>
+        <h2 class="section-title">Signature Pieces</h2>
+        <div class="featured-grid">
+            <!-- Item 1 -->
+            <article class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZHUKeyzRsDxOMZCzvotVQmvkRB7aTutbNKw&s" alt="Gold Necklace">
+                <h3>Aura Gold Necklace</h3>
+                <p>$1,200</p>
+            </article>
+            <!-- Item 2 -->
+            <article class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvxAwI34mwGbbrkDVTL29FrhZY0In9_WHcHg&s" alt="Diamond Ring">
+                <h3>Emerald Cut Ring</h3>
+                <p>$2,500</p>
+            </article>
+            <!-- Item 3 -->
+            <article class="product-card">
+                <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRbJPK4lXlSSCOBTv8L9vZ_wBhy1MFXsc5F2xsKqmzHwI1tIORo7QEj5NGNbw3PCUJRIt32sUtjLR5O0w2HLzKd6kVtYX2CoAlUYW5ZWxENhhTAE5mEOMnsoORW3uVCm87o1B8&usqp=CAc" alt="Diamond Earrings">
+                <h3>Pearl Drop Earrings</h3>
+                <p>$850</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 4. Features Section (Flexbox) -->
+    <section class="features">
+        <div class="feature-item">
+            <h3>Handcrafted</h3>
+            <p>Artisan made with precision.</p>
+        </div>
+        <div class="feature-item">
+            <h3>Ethical Sourcing</h3>
+            <p>Conflict-free diamonds & gold.</p>
+        </div>
+        <div class="feature-item">
+            <h3>Warranty</h3>
+            <p>Lifetime guarantee on repairs.</p>
+        </div>
+    </section>
+
+    <!-- 5. Footer -->
+    <footer>
+        <div>
+            <h3>AURA</h3>
+            <p>123 Jewelry Lane, NY</p>
+        </div>
+        <div>
+            <h4>Links</h4>
+            <ul>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Shipping</a></li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+</html>
